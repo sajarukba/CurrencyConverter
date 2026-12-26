@@ -1,0 +1,7 @@
+# ملفات Visual Studio والبناء التي لا ترفع على GitHub
+.vs/
+bin/
+obj/
+packages/
+*.user
+*.suo
